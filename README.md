@@ -1,1 +1,1 @@
-# git-practice
+# git-practiceGitの練習をしています。
